@@ -10,6 +10,7 @@
   "scripts": {
     "build": "tsc && shx chmod +x dist/*.js",
     "start": "node dist/server.js",
+    "start:http": "node dist/server-http.js",
     "dev": "nodemon --watch src --ext ts,json --exec \"npm run build\"",
     "release": "release-it",
     "release:dry-run": "release-it --dry-run"
@@ -26,6 +27,8 @@
   ],
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1",
     "zod": "^3.25.0"
   },
   "devDependencies": {

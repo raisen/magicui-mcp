@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: magicui-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start:http
+    envVars:
+      - key: NODE_ENV
+        value: production
